@@ -417,6 +417,48 @@ a.text-muted:hover {
   font-size: 2.5rem;
 }
 
+
+/* Digital Mill — Copyright Credit */
+.digital-mill-credit {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.8;
+  letter-spacing: 0.15px;
+}
+
+.digital-mill-credit-link {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  text-underline-offset: 4px;
+  transition: color 0.25s ease;
+}
+
+.digital-mill-credit-link:hover {
+  color: #ffeacc;
+  text-decoration: underline;
+}
+
+.digital-mill-credit-link:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+@media (max-width: 991.98px) {
+  .digital-mill-credit {
+    text-align: center;
+    margin-bottom: 10px !important;
+  }
+}
+
+@media (max-width: 450px) {
+  .digital-mill-credit {
+    font-size: 11px;
+  }
+}
+
+
 @media (max-width: 850px) and (orientation: portrait) {
   .card-manage {
     flex-direction: column;
